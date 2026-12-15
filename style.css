@@ -1,0 +1,5 @@
+*{box-sizing:border-box}body{margin:0;background:#02030a;color:#e8e8ee;font:15px/1.65 ui-monospace,'Roboto Mono',Menlo,Consolas,monospace}
+main{max-width:640px;margin:0 auto;padding:56px 22px 80px}h1{font-size:1.6rem;font-weight:600;margin:0 0 6px;letter-spacing:.02em}
+h2{font-size:1rem;margin:30px 0 6px;color:#ffb648;font-weight:600}p,li{color:#c4c4cf}a{color:#7c9cff}ul{padding-left:20px}
+.sub{color:#8a8a96;margin:0 0 28px}.card{display:block;border:1px solid #1d2030;border-radius:12px;padding:16px 18px;margin:12px 0;text-decoration:none;background:#0a0c16}
+.card b{color:#e8e8ee;display:block}.card span{color:#8a8a96;font-size:.9rem}footer{margin-top:48px;color:#5c5c68;font-size:.8rem}
